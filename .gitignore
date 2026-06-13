@@ -21,3 +21,6 @@ redis-data/
 
 .DS_Store
 Thumbs.db
+
+.gh-cli/
+.gh-cli.zip
